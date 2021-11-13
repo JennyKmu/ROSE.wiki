@@ -1,5 +1,3 @@
-# Standalone (.exe) install and use
-
 ## Installation and Use -- Standalone Executable (.exe release)
 
 1. Save your game.
