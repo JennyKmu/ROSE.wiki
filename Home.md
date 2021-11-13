@@ -74,7 +74,7 @@ Currently, available features are:
 
 * **The program starts, but doesn't find any savefile**
   * Check that the program is placed in the right folder, next to your saves
-  * If it is, and you're using the .pyz release, then it's most likely an issue with your python installation. Reinstall it from the official https://www.python.org/downloads/. Also check you're using a version 3.10+. **Installation from Windows Store will not work properly!**
+  * If it is, and you're using the .pyz release, then it's most likely an issue with your python installation. Reinstall it from the [official download page](https://www.python.org/downloads/). Also check you're using a version 3.10+. **Installation from Windows Store will not work properly!**
 * **The program starts, but tells me a module is not found**
   * Install the python module that was not found using pip. Check below for detailed instruction.
 * **Windows tell me there's a virus in the released .exe file**
@@ -83,4 +83,4 @@ Currently, available features are:
   * Making it so Windows doesn't see a virus in the file would be too much of a hassle at this stage of development.
   * If you really don't want to use the .exe file because of that, you can always use the .pyz version which won't trigger Windows Defender.
 * The UI is not yet functional with Unix systems, and hasn't been tested with Mac (probably not working either).
-* If you can't find a solution to your issue, the preferred way is to open an new issue on GitHub (if necessary joining your savefile, changing the extension to .txt so that GitHub allows you to upload it) there: https://github.com/JennyKmu/RRO_savefile_editor/issues
+* If you can't find a solution to your issue, the preferred way is to open an new [issue on GitHub](https://github.com/JennyKmu/RRO_savefile_editor/issues) (if necessary joining your savefile, changing the extension to .txt so that GitHub allows you to upload it).
