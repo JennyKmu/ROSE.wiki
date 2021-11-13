@@ -12,41 +12,15 @@ There are two ways to use the program. You can either:
   * Advantages: only one file to download and execute, theoretically no need to install python or anything else.
   * Disadvantages: the executable is heavier, you'll have to fully download it with each update, it can only run on Windows, and might not run at all depending on your configuration. **Windows defender will flag the .exe as containing a virus, while it is not the case**. You can reassure yourself by checking the SHA256 hash of the file you downloaded (see below).
 
-Below is the detailed guide for using the .pyz files.
-
-Using the .exe is straightforward: download the .exe file, place it in the same folder as your saves, and execute it.
+See the following wiki pages for detailed instructions:
+* [Python (.pyz) install and use](https://github.com/JennyKmu/RRO_savefile_editor/wiki/Python-(.pyz)-install-and-use)
+* [Standalone (.exe) install and use](https://github.com/JennyKmu/RRO_savefile_editor/wiki/Standalone-(.exe)-install-and-use)
 
 ## Checksums
 
 With each release will be included the SHA-256 hash of the .pyz and .exe files. This made to check that the files haven't been tempered with since they were prepared for release (meaning that no one modified them). To check that the hash is correct, open a command prompt (powershell) at the location of the downloaded file, and type: ``Get-FileHash  <filename> -Algorithm SHA256 | Format-List``. Compare the result to the hash given with the release notice.
 
-## Requirements (for .pyz file)
-
-* Having a working Python 3 install. Development was made using Python 3.10, so the program will warn you if you try using an older version, but allow you to continue if it's a Python 3 version above Python 3.9.
-* Having necessary python modules installed:
-  * numpy (see https://pypi.org/project/numpy/ )
-
-Setting up pip so that you can easily install python modules is recommended. More requirements will be added in the future.
-
-## Installation and Use -- Python (.pyz release)
-
-1. Save your game.
-2. Download the latest .pyz file from the **release** list (https://github.com/JennyKmu/RRO_savefile_editor/releases) and place it inside your save folder (should be located somewhere around ``C:\Users\Username\AppData\Local\arr\Saved\SaveGames`` ). **No need to decompress the file**, if your python install was properly made, windows will correctly detect it as a python program.
-3. Even though the program will create backups of your saves, **it is still recommended to create your own backups.**
-4. Double-click on the .pyz file, and follow instructions. At any point, you can exit the program by pressing ``Ctrl+D`` (or less cleanly by pressing ``Ctrl+C``)
-5. Likewise, you can always go back to previous menu by pressing ``Escape`` (escaping from the savefile selection menu will exit the program).
-6. Exit the current session in-game or start the game, and load the file you edited.
-
-## Installation and Use -- Standalone Executable (.exe release)
-
-1. Save your game.
-2. Download the latest .exe file from the **release** list (https://github.com/JennyKmu/RRO_savefile_editor/releases) and place it inside your save folder (should be located somewhere around ``C:\Users\Username\AppData\Local\arr\Saved\SaveGames`` ). **Windows defender will flag the file as containing a virus, which is not the case.**
-3. Even though the program will create backups of your saves, **it is still recommended to create your own backups.**
-4. Double-click on the .exe file, and follow instructions. At any point, you can exit the program by pressing ``Ctrl+D`` (or less cleanly by pressing ``Ctrl+C``)
-5. Likewise, you can always go back to previous menu by pressing ``Escape`` (escaping from the savefile selection menu will exit the program).
-6. Exit the current session in-game or start the game, and load the file you edited.
-
-## Functionalities
+## Features
 
 Currently, available features are:
 * **Players Menu**
@@ -110,17 +84,3 @@ Currently, available features are:
   * If you really don't want to use the .exe file because of that, you can always use the .pyz version which won't trigger Windows Defender.
 * The UI is not yet functional with Unix systems, and hasn't been tested with Mac (probably not working either).
 * If you can't find a solution to your issue, the preferred way is to open an new issue on GitHub (if necessary joining your savefile, changing the extension to .txt so that GitHub allows you to upload it) there: https://github.com/JennyKmu/RRO_savefile_editor/issues
-
-## Setting up the environment -- Python (.pyz release)
-
-* First go to the official https://www.python.org/downloads/, download Python 3 (latest release recommended), and install it. When asked so, **add pip to Path**.
-* Open a command prompt (cmd or powershell) as administrator, and type in either:
-  * ``pip install numpy``
-  * ``python -m pip install numpy``
-
-If you already had installed Python, but the pip command doesn't work, then you'll need to add pip to Path yourself (you probably didn't check the option to do so when installing Python originally). To do so:
-* In the Windows search bar, look for "Environment Variables", and open the tool that shows up.
-* In that tool, click "Environment Variables"
-* Select the "Path" variable, and click "Modify"
-* **Do not delete anything there**. Add a new line, in which you will put the Path/To/Python/Install/Scripts (Usually C:\\Users\\Username\\AppData\\Local\\Programs\\Python\\Python38-32\\Scripts)
-* Apply your changes and exit the tool. Now pip should work well, go back to first step.
