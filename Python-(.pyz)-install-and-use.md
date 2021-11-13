@@ -1,5 +1,3 @@
-# Python (.pyz) install and use
-
 ## Requirements (for .pyz file)
 
 * Having a working Python 3 install. Development was made using Python 3.10, so the program will warn you if you try using an older version, but allow you to continue if it's a Python 3 version above Python 3.9.
