@@ -1,4 +1,4 @@
-﻿# ROSE - v0.3.8 - Beta release
+﻿# ROSE - v0.3.9 Beta release
 
 This program is intended to be used as an external tool to Railroads Online server hosts. It will read save files, allow to modify entries within it, and then save the file (creating a backup file in the process).
 
@@ -27,20 +27,37 @@ Currently, available features are:
     * Editing xp value for each player;
     * Editing money value for each player;
 * **Rolling Stock Menu**
-    * **Rename**: Editing rolling stock names and numbers;
+    * **Rename**: 
+      Editing rolling stock names and numbers
       * Editing is limited to what can be displayed on each rolling stock. Override by starting with  `\i` when entering a new value.
-    * **Respawn**: Rolling stock respawn:
+      * This limit might be revised to compare the actual space the writing takes instead of character count at a later point
+    * **Respawn**: 
+      Rolling stock respawn:
       * Allows to respawn rolling stock at one of the six spawn points. The rolling stock should be re-railed when respawning at one of the spawn points.
       * If all the points are occupied, an option is available to teleport rolling stock close to the spawn points (behind the deck at the end of the tracks).
       * Detects most cars that fell through the ground and indicates them in the menu.
-    * **Cargo**: Editing cargo on wagons:
-      * Changing cargo type (within allowed types and empty)
+    * **Cargo**: 
+      Editing cargo on wagons:
+      * Changing cargo type 
+        * Within allowed types for this car and Empty
         * Upon switching to 'Empty', the wagon is emptied. If switching to any cargo, the wagon is filled.
-      * Changing cargo amount
-    * **Locomotive Restock**: Editing Engine and Tender contents:
-      * Refill firewood, water, but not sand as it is not yet saved by the game.
-    * **Change Attachments**: Editing attachments for locomotives
+      * Changing cargo amount when not Empty
+    * **Locomotive Restock**: 
+      Editing Engine, Tender and caboose (NEW) contents:
+      * Refill firewood, water, sand (where applicable)
+    * **Change Attachments**: 
+      Editing attachments for locomotives
       * Note: Mogul Tender Headlight 2 only persists once, loading the game. The game saves it wrongly as 0 (which you can see in the editor), this bug is known to the game devs.
+    * **Replace Flatcar Types** NEW: 
+      Switch your car types around.
+      * Only supports Logcars, Stakes, Bulkheads, Hoppers and Tankers
+      * Resets loaded cargo. Use the cargo menu to add cargo after changing.
+* **Teleport** NEW
+    * Teleport a player to:
+      * Spawn
+      * any industry
+      * cabooses
+      * another player
 * **Environment Menu**
     * **Edit Industry Contents**
     * **Edit Utility Contents**:
@@ -51,14 +68,16 @@ Currently, available features are:
       * Tracks/Groundwork/Bridges
       * Switches
       * Player placed buildings
-      * Also cut some (17) ill positioned trees if they're not already cut
+      * Also cut some ill positioned trees if they're not already cut
       * This feature might take a bit of computation time, but unless the program crashes (and tells you it crashed), it is running. Tested on a save with around 17000 trees for 20000 spline control points, and ran in under 3 seconds.
+      * Note: This is right now a very rough feature, especially around buildings, so trees might not be planted as close as you'd expect. This may be revisited in the future.
+    * **Repaint sheds** NEW: 
+      change the color of your shed
     * **Reset trees to new game state (EXPERIMENTAL)**: resets trees back to the state they are in when starting a new game, without any check of any sort. Use at your own risks.
 
 ## In the work
 
 ### Ongoing
-* Teleportation of players
 * Plotting a map of the network
 * Exporting SVG files of the network
 * Improvements of the UI
@@ -68,7 +87,7 @@ Currently, available features are:
 * Build new tracks
 * Deletion of rolling stock, tracks, or players
 * A "No cheat" mode, which will allow to take loans, sell unused rolling stock (at a lower price), order refills for water, sand or firewood...
-* GUI (or JUI as Leif likes to call it)
+* GUI
 
 ## Q&A
 
