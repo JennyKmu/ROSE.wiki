@@ -1,8 +1,6 @@
-﻿# ROSE - v0.3.9 Beta release
+﻿# ROSE - v0.3.9
 
 This program is intended to be used as an external tool to Railroads Online server hosts. It will read save files, allow to modify entries within it, and then save the file (creating a backup file in the process).
-
-This is a **Beta release**, please report any issue on this project's issue page.
 
 There are two ways to use the program. You can either:
 * Have a python installation, with required modules, and use the released .pyz files.
@@ -43,16 +41,16 @@ Currently, available features are:
         * Upon switching to 'Empty', the wagon is emptied. If switching to any cargo, the wagon is filled.
       * Changing cargo amount when not Empty
     * **Locomotive Restock**: 
-      Editing Engine, Tender and caboose (NEW) contents:
+      Editing Engine, Tender and Caboose contents:
       * Refill firewood, water, sand (where applicable)
     * **Change Attachments**: 
       Editing attachments for locomotives
       * Note: Mogul Tender Headlight 2 only persists once, loading the game. The game saves it wrongly as 0 (which you can see in the editor), this bug is known to the game devs.
-    * **Replace Flatcar Types** NEW: 
+    * **Replace Flatcar Types**: 
       Switch your car types around.
       * Only supports Logcars, Stakes, Bulkheads, Hoppers and Tankers
       * Resets loaded cargo. Use the cargo menu to add cargo after changing.
-* **Teleport** NEW
+* **Teleport**
     * Teleport a player to:
       * Spawn
       * any industry
@@ -71,18 +69,21 @@ Currently, available features are:
       * Also cut some ill positioned trees if they're not already cut
       * This feature might take a bit of computation time, but unless the program crashes (and tells you it crashed), it is running. Tested on a save with around 17000 trees for 20000 spline control points, and ran in under 3 seconds.
       * Note: This is right now a very rough feature, especially around buildings, so trees might not be planted as close as you'd expect. This may be revisited in the future.
-    * **Repaint sheds** NEW: 
+    * **Repaint sheds**: 
       change the color of your shed
     * **Reset trees to new game state (EXPERIMENTAL)**: resets trees back to the state they are in when starting a new game, without any check of any sort. Use at your own risks.
 
-## In the work
+## Roadmap
 
 ### Ongoing
+* Jenny is currently unable to continue here, so everything GUI-related will be postponed
+* Leif is working on-off on some features that aren't even on this list
+* If you feel there's _the_ feature missing, pop an issue or tackle it yourself and create a pull request. This is open source after all
+
+### Planned features
 * Plotting a map of the network
 * Exporting SVG files of the network
 * Improvements of the UI
-
-### Coming later
 * Better teleportation of rolling stock, as well as rerailing
 * Build new tracks
 * Deletion of rolling stock, tracks, or players
@@ -101,5 +102,9 @@ Currently, available features are:
   * You can check the SHA256 hash to check that the file you downloaded isn't corrupted.
   * Making it so Windows doesn't see a virus in the file would be too much of a hassle at this stage of development.
   * If you really don't want to use the .exe file because of that, you can always use the .pyz version which won't trigger Windows Defender.
+* **Anything else is broken, it's showing an error**
+  * Check you're running the latest version of Rose. Any game update might break this save editor.
+  * If it still persists, open an issue here on GitHub or ping us on one of the discords, providing the full output the program is giving you.
+  * Give us some time to update, this is our free time dedicated to this program and the game itself.
 * The UI is not yet functional with Unix systems, and hasn't been tested with Mac (probably not working either).
 * If you can't find a solution to your issue, the preferred way is to open an new [issue on GitHub](https://github.com/JennyKmu/RRO_savefile_editor/issues) (if necessary joining your savefile, changing the extension to .txt so that GitHub allows you to upload it).
